@@ -52,7 +52,7 @@ scripts/validate-templates.sh
 
 Project and repository-hygiene caller templates require the
 matching reusable workflows to exist in `github-workflows`; render
-`{{github_workflows_ref}}` to a published tag before copying them into a repo.
+`{{github_workflows_ref}}` to `v1`, github-workflows' major tag, before copying them into a repo.
 
 ## Links
 
